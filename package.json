@@ -1,6 +1,6 @@
 {
   "name": "korean-etax-invoice",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "전자세금계산서 매입·매출 내역과 합계표, 거래처·품목, 전송 상태를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean electronic tax invoice sales, purchase, summary and status records.",
   "keywords": [
     "korean",
