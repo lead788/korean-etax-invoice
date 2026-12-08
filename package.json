@@ -1,0 +1,53 @@
+{
+  "name": "korean-etax-invoice",
+  "version": "1.0.0",
+  "description": "전자세금계산서 매입·매출 내역과 합계표, 거래처·품목, 전송 상태를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean electronic tax invoice sales, purchase, summary and status records.",
+  "keywords": [
+    "korean",
+    "korea",
+    "tax-invoice",
+    "e-tax-invoice",
+    "sales-purchase-ledger",
+    "전자세금계산서",
+    "세금계산서조회",
+    "매입매출",
+    "합계표",
+    "수정세금계산서",
+    "거래처목록",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_etax_sales_list?utm_source=npm&utm_medium=lib&utm_campaign=korean-etax-invoice",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-etax-invoice.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-etax-invoice/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
