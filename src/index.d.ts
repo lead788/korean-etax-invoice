@@ -32,7 +32,7 @@ export interface RequestEtaxSalesListInput {
 	telco?: string;
 	/** 사업자등록번호 10자리 */
 	businessNo: string;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 	/** 조회 시작일 8자리(YYYYMMDD). 없으면 최근 90일 */
 	from?: string;
@@ -64,7 +64,7 @@ export interface RequestEtaxPurchaseListInput {
 	telco?: string;
 	/** 사업자등록번호 10자리 */
 	businessNo: string;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 	/** 조회 시작일 8자리(YYYYMMDD). 없으면 최근 90일 */
 	from?: string;
@@ -96,7 +96,7 @@ export interface RequestEtaxSalesSummaryInput {
 	telco?: string;
 	/** 사업자등록번호 10자리 */
 	businessNo: string;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 	/** 조회 시작일 8자리(YYYYMMDD). 없으면 최근 90일 */
 	from?: string;
@@ -128,7 +128,7 @@ export interface RequestEtaxPurchaseSummaryInput {
 	telco?: string;
 	/** 사업자등록번호 10자리 */
 	businessNo: string;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 	/** 조회 시작일 8자리(YYYYMMDD). 없으면 최근 90일 */
 	from?: string;
@@ -172,7 +172,7 @@ export interface RequestEtaxIssueInput {
 	items: string;
 	/** 바인딩이 없을 때 사업자 정보 확인에 동의하면 true */
 	agreed?: boolean;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 }
 /** 전자세금계산서 조회 요청 */
@@ -216,7 +216,7 @@ export interface RequestEtaxAmendInput {
 	items: string;
 	/** 바인딩이 없을 때 사업자 정보 확인에 동의하면 true */
 	agreed?: boolean;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 }
 /** 수정세금계산서 조회 요청 */
@@ -246,7 +246,7 @@ export interface RequestEtaxStatsInput {
 	from?: string;
 	/** 조회 종료 연월 6자리(YYYYMM). 없으면 이번 달 */
 	to?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 	/** 대표자 본인 확인 동의. bind_id 가 없으면 true 로 보내야 접수됩니다. 빠지면 인증을 보내지 않고 무과금으로 거절합니다. 결과에 대표자명이 있으면 응답의 bind_id 로 다음 조회에 다시 쓸 수 있습니다. */
 	agreed?: boolean;
@@ -278,7 +278,7 @@ export interface RequestEtaxStatusInput {
 	approval_nos: string;
 	/** 바인딩이 없을 때 사업자 정보 확인에 동의하면 true */
 	agreed?: boolean;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 }
 /** 전자세금계산서 전송 상태 조회 요청 */

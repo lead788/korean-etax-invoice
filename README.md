@@ -166,7 +166,7 @@ console.log(result);
 | `authProvider` | string | 필수 / Required | 간편인증 방식 | Simple authentication method |
 | `telco` | string | 조건부 / Conditional | 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) | Carrier (required when authProvider is pass: S, K, L, SA, KA, LA) |
 | `businessNo` | string | 필수 / Required | 사업자등록번호 10자리 | Business registration number, 10 digits |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 | `from` | string | 선택 / Optional | 조회 시작일 8자리(YYYYMMDD). 없으면 최근 90일 | Query start date, 8 digits (YYYYMMDD). Last 90 days if omitted |
 | `to` | string | 선택 / Optional | 조회 종료일 8자리(YYYYMMDD). 없으면 오늘 | Query end date, 8 digits (YYYYMMDD). Today if omitted |
 | `agreed` | boolean | 선택 / Optional | 바인딩이 없을 때 사업자 정보 확인에 동의하면 true | Set to true to consent to checking business information when there is no binding |
@@ -347,7 +347,7 @@ console.log(result);
 | `authProvider` | string | 필수 / Required | 간편인증 방식 | Simple authentication method |
 | `telco` | string | 조건부 / Conditional | 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) | Carrier (required when authProvider is pass: S, K, L, SA, KA, LA) |
 | `businessNo` | string | 필수 / Required | 사업자등록번호 10자리 | Business registration number, 10 digits |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 | `from` | string | 선택 / Optional | 조회 시작일 8자리(YYYYMMDD). 없으면 최근 90일 | Query start date, 8 digits (YYYYMMDD). Last 90 days if omitted |
 | `to` | string | 선택 / Optional | 조회 종료일 8자리(YYYYMMDD). 없으면 오늘 | Query end date, 8 digits (YYYYMMDD). Today if omitted |
 | `agreed` | boolean | 선택 / Optional | 바인딩이 없을 때 사업자 정보 확인에 동의하면 true | Set to true to consent to checking business information when there is no binding |
@@ -528,7 +528,7 @@ console.log(result);
 | `authProvider` | string | 필수 / Required | 간편인증 방식 | Simple authentication method |
 | `telco` | string | 조건부 / Conditional | 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) | Carrier (required when authProvider is pass: S, K, L, SA, KA, LA) |
 | `businessNo` | string | 필수 / Required | 사업자등록번호 10자리 | Business registration number, 10 digits |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 | `from` | string | 선택 / Optional | 조회 시작일 8자리(YYYYMMDD). 없으면 최근 90일 | Query start date, 8 digits (YYYYMMDD). Last 90 days if omitted |
 | `to` | string | 선택 / Optional | 조회 종료일 8자리(YYYYMMDD). 없으면 오늘 | Query end date, 8 digits (YYYYMMDD). Today if omitted |
 | `agreed` | boolean | 선택 / Optional | 바인딩이 없을 때 사업자 정보 확인에 동의하면 true | Set to true to consent to checking business information when there is no binding |
@@ -694,7 +694,7 @@ console.log(result);
 | `authProvider` | string | 필수 / Required | 간편인증 방식 | Simple authentication method |
 | `telco` | string | 조건부 / Conditional | 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) | Carrier (required when authProvider is pass: S, K, L, SA, KA, LA) |
 | `businessNo` | string | 필수 / Required | 사업자등록번호 10자리 | Business registration number, 10 digits |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 | `from` | string | 선택 / Optional | 조회 시작일 8자리(YYYYMMDD). 없으면 최근 90일 | Query start date, 8 digits (YYYYMMDD). Last 90 days if omitted |
 | `to` | string | 선택 / Optional | 조회 종료일 8자리(YYYYMMDD). 없으면 오늘 | Query end date, 8 digits (YYYYMMDD). Today if omitted |
 | `agreed` | boolean | 선택 / Optional | 바인딩이 없을 때 사업자 정보 확인에 동의하면 true | Set to true to consent to checking business information when there is no binding |
@@ -866,7 +866,7 @@ console.log(result);
 | `writtenDate` | string | 선택 / Optional | 작성일자 8자리(YYYYMMDD). 없으면 오늘 | Issue date, 8 digits (YYYYMMDD). Today if omitted |
 | `items` | string | 필수 / Required | 품목 목록(itemName·quantity·unitPrice· supplyAmount·taxAmount) | Item list (itemName, quantity, unitPrice, upplyAmount, taxAmount) |
 | `agreed` | boolean | 선택 / Optional | 바인딩이 없을 때 사업자 정보 확인에 동의하면 true | Set to true to consent to checking business information when there is no binding |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
 
@@ -1021,7 +1021,7 @@ console.log(result);
 | `writtenDate` | string | 선택 / Optional | 작성일자 8자리(YYYYMMDD). 없으면 오늘 | Issue date, 8 digits (YYYYMMDD). Today if omitted |
 | `items` | string | 필수 / Required | 품목 목록(itemName·quantity·unitPrice· supplyAmount·taxAmount) | Item list (itemName, quantity, unitPrice, upplyAmount, taxAmount) |
 | `agreed` | boolean | 선택 / Optional | 바인딩이 없을 때 사업자 정보 확인에 동의하면 true | Set to true to consent to checking business information when there is no binding |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
 
@@ -1171,7 +1171,7 @@ console.log(result);
 | `businessNo` | string | 필수 / Required | 사업자등록번호 10자리 | Business registration number, 10 digits |
 | `from` | string | 선택 / Optional | 조회 시작 연월 6자리(YYYYMM). 없으면 올해 1월 | Query start year-month, 6 digits (YYYYMM). January of this year if omitted |
 | `to` | string | 선택 / Optional | 조회 종료 연월 6자리(YYYYMM). 없으면 이번 달 | Query end year-month, 6 digits (YYYYMM). This month if omitted |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 | `agreed` | boolean | 선택 / Optional | 대표자 본인 확인 동의. bind_id 가 없으면 true 로 보내야 접수됩니다. 빠지면 인증을 보내지 않고 무과금으로 거절합니다. 결과에 대표자명이 있으면 응답의 bind_id 로 다음 조회에 다시 쓸 수 있습니다. | Consent to verify the representative's identity. If bind_id is absent, it must be sent as true to be accepted. If missing, authentication is not sent and the request is rejected without charge. If the result contains the representative's name, the bind_id in the response can be reused for the next lookup. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
@@ -1340,7 +1340,7 @@ console.log(result);
 | `businessNo` | string | 필수 / Required | 사업자등록번호 10자리 | Business registration number, 10 digits |
 | `approval_nos` | string | 필수 / Required | 확인할 승인번호 목록(최대 100건) | List of approval numbers to check (up to 100) |
 | `agreed` | boolean | 선택 / Optional | 바인딩이 없을 때 사업자 정보 확인에 동의하면 true | Set to true to consent to checking business information when there is no binding |
-| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 없으면 personal | Business type. For corporate, personal if absent |
+| `business_type` | string | 선택 / Optional | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal | Business type. corporate requires a joint certificate; personal works with simple authentication or a joint certificate. Defaults to personal. |
 
 **응답 샘플 / Sample response** — 값은 개발가이드의 가상 예시이며 개인정보·인증키 모양은 가렸습니다. 실제 값은 조회 대상과 계정에 따라 다릅니다. / Values are fictional examples from the developer guide; personal data and keys are masked. Real values depend on the target and your account.
 
